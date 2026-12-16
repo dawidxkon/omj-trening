@@ -245,8 +245,8 @@ t(10,2,'okregi przystawanie',3,"Na bokach BC i AC leżą D i E, że AE = BD. Pok
 ["Niech M leży na okręgu i na symetralnej AB, po tej samej stronie AB co C. Wtedy AM = BM.","Kąty CAM i CBM są wpisane i oparte na tym samym łuku CM, więc są równe.","AE = BD z założenia. Trójkąty AEM i BDM są przystające (bok–kąt–bok).","Stąd EM = DM, więc M leży na symetralnej DE. To szukany punkt na okręgu."],
 "Trudno zbadać przecięcie dwóch prostych? Weź punkt na jednej z nich i pokaż, że leży też na drugiej.");
 t(10,3,'parzystosc szufladki',1,"Na ścianach sześcianu są liczby całkowite, a na krawędziach sumy z dwóch sąsiednich ścian. Pokaż, że co najmniej 4 sumy są parzyste.",
-["Kiedy suma dwóch liczb jest parzysta?","Popatrz na 3 ściany przy jednym wierzchołku. Wśród 3 liczb dwie mają tę samą parzystość.","Jeden wierzchołek daje 1 parzystą krawędź. Znajdź 4 wierzchołki, które nie mają wspólnych krawędzi."],
-["Przy wierzchołku spotykają się 3 ściany. Wśród 3 liczb dwie mają tę samą parzystość, więc ich suma jest parzysta.","Zatem przy każdym wierzchołku co najmniej 1 z 3 krawędzi ma liczbę parzystą.","Wybierz 4 wierzchołki, z których żadne dwa nie są połączone krawędzią (co drugi, jak na szachownicy). Razem mają 4·3 = 12 różnych krawędzi.","Każdy daje co najmniej jedną parzystą krawędź i są one różne, więc jest ich co najmniej 4."],
+["Kiedy suma dwóch liczb jest parzysta?","Popatrz na 3 ściany przy jednym wierzchołku. Wśród 3 liczb dwie mają tę samą parzystość.","Przy każdym wierzchołku jest więc co najmniej 1 parzysta krawędź. Znajdź 4 wierzchołki, które nie mają wspólnych krawędzi."],
+["Przy wierzchołku spotykają się 3 ściany. Wśród 3 liczb dwie mają tę samą parzystość, więc ich suma jest parzysta.","Zatem przy każdym wierzchołku co najmniej 1 z 3 krawędzi ma liczbę parzystą.","Wybierz 4 wierzchołki, z których żadne dwa nie są połączone krawędzią (co drugi, jak na szachownicy). Gdy dolna ściana to ABCD, a nad nią leży A′B′C′D′, mogą to być A, C, B′, D′. Z każdego wychodzą 3 krawędzie i żadna się nie powtarza, więc razem to wszystkie 12 krawędzi.","Każdy daje co najmniej jedną parzystą krawędź i są one różne, więc jest ich co najmniej 4.","Uwaga: w oficjalnym PDF jest literówka. Zamiast D′B′ powinno być D′C′, bo D′B′ to przekątna ściany, a nie krawędź."],
 "Nie licz tej samej krawędzi dwa razy. Dlatego wybieramy wierzchołki bez wspólnych krawędzi.");
 t(10,4,'pierwsze podzielnosc',2,"Liczby pierwsze p > q > r > s są co tyle samo. Pokaż, że p − s dzieli się przez 18.",
 ["Oznacz wspólną różnicę przez a. Ile wynosi p − s?","p − s = 3a, więc trzeba pokazać, że a dzieli się przez 6, czyli przez 2 i przez 3.","Parzystość: q i r są nieparzyste. Dla 3: zbadaj reszty liczb s, s+a, s+2a."],
@@ -590,8 +590,12 @@ const Z=T.map(([e,n,s,l,p,h,r,u])=>{const a=SR[e]?.[n-1]??null;
  return{id:e+'.'+n,e,n,s,a,l:a==null?l:a>=2?1:a>=1?2:3,p,h,r,u}});
 const ZI=Object.fromEntries(Z.map(z=>[z.id,z])),SI=Object.fromEntries(SCH.map(s=>[s.id,s]));
 const LV=['','łatwiejsze','średnie','trudne'];
-let st={z:{},s:{},q:{},x:{}};try{st=Object.assign(st,JSON.parse(localStorage.getItem('omj2')||'{}'))}catch(e){}
-const save=()=>{try{localStorage.setItem('omj2',JSON.stringify(st))}catch(e){}};
+let st,raw;
+const load=()=>{let r=null;try{r=localStorage.getItem('omj2')}catch(e){}if(st&&r===raw)return false;raw=r;st={z:{},s:{},q:{},x:{}};try{Object.assign(st,JSON.parse(r||'{}'))}catch(e){}return true};load();
+const save=()=>{const r=JSON.stringify(st);try{localStorage.setItem('omj2',r);raw=r;return true}catch(e){return false}};
+// Inna karta mogła coś zapisać: wczytaj to, zanim ta karta zapisze swoje.
+const sync=()=>{if(load()&&!location.hash.startsWith('#/trening')){const y=scrollY;go();scrollTo(0,y)}};
+addEventListener('storage',sync);addEventListener('pageshow',sync);addEventListener('focus',sync);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});
 const zs=id=>st.z[id]||(st.z[id]={});
 const pk=id=>st.z[id]?.p;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -643,13 +647,13 @@ z(id){const z=ZI[id];if(!z)return V.zadania();const q=zs(id),h=q.h||0,i=Z.indexO
  <h2>Rozwiązanie</h2>${q.r?`<p>Schemat: ${z.s.map(s=>`<a class="tag" href="#/s/${s}">${SI[s].n}</a>`).join(' ')}</p><ol>${z.r.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="box r"><b>Na co uważać:</b> ${esc(z.u)}</div>`:'<p class="lead">Zapisz swoje rozwiązanie na kartce, zanim porównasz.</p><button class="btn" id="rb">Pokaż rozwiązanie i schemat</button>'}
  <p>${ur(z.e)?`<a href="${ur(z.e)}" target="_blank" rel="noopener">Oficjalne rozwiązanie z rysunkami (PDF)</a>`:'Do I edycji nie ma oficjalnych rozwiązań w internecie. To rozwiązanie ułożył Claude.'}</p>
  <h2>Ile punktów sobie dajesz?</h2><div class="row">${[[6,'6: wszystko dobrze'],[5,'5: drobna usterka'],[2,'2: ważny krok'],[0,'0: jeszcze nie']].map(([p,n])=>`<button class="btn ${q.p===p?'sel':''}" data-p="${p}" aria-pressed="${q.p===p}">${n}</button>`).join('')}</div>
- <h2><label for="nt">Moje notatki</label></h2><textarea id="nt" placeholder="Np. zabrakło przypadku x = −y">${esc(q.n||'')}</textarea>
+ <h2><label for="nt">Moje notatki</label></h2><textarea id="nt" placeholder="Np. zabrakło przypadku x = −y">${esc(q.n||'')}</textarea><p class="lv" id="ns" role="status">${q.n?'Zapisane na tym urządzeniu.':'Notatki zapisują się same, na tym urządzeniu.'}</p>
  <div class="row" style="margin-top:20px">${nb(Z[i-1]?.e==z.e&&Z[i-1],'← Poprzednie')}${nb(Z[i+1]?.e==z.e&&Z[i+1],'Następne →')}</div>`;
  const re=()=>{save();const y=scrollY;V.z(id);scrollTo(0,y)};
  const b=x=>document.getElementById(x);
  if(b('hb'))b('hb').onclick=()=>{q.h=h+1;re()};if(b('rb'))b('rb').onclick=()=>{q.r=1;re()};
  M.querySelectorAll('[data-p]').forEach(x=>x.onclick=()=>{const p=+x.dataset.p;if(q.p===p)delete q.p;else q.p=p;re()});
- b('nt').oninput=e=>{q.n=e.target.value;save()}},
+ b('nt').oninput=e=>{q.n=e.target.value;b('ns').textContent=save()?'Zapisane na tym urządzeniu.':'Nie udało się zapisać. Przeglądarka blokuje zapis: wyłącz tryb prywatny albo otwórz stronę w Safari lub Chrome.'}},
 trening(){const los=a=>a[Math.random()*a.length|0];const z=los(Z.filter(z=>z.id!=V.last));V.last=z.id;
  const zle=SCH.filter(s=>!z.s.includes(s.id)).sort(()=>Math.random()-.5).slice(0,3),op=[SI[z.s[0]],...zle].sort(()=>Math.random()-.5);
  const w=()=>`${st.q.ok||0} dobrze na ${st.q.all||0}`;
