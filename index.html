@@ -52,7 +52,7 @@ t(1,1,'bryly',1,"Graniastosłup ma 2 razy więcej wierzchołków niż ostrosłup
 ["Ile wierzchołków i ścian ma ostrosłup, który ma w podstawie n-kąt? A graniastosłup z m-kątem w podstawie?","Ostrosłup: n+1 wierzchołków i n+1 ścian. Graniastosłup: 2m wierzchołków i m+2 ściany.","Zapisz warunek: 2m = 2(n+1). Wylicz m i porównaj liczby ścian."],
 ["Ostrosłup o podstawie n-kąta ma n+1 wierzchołków i n+1 ścian.","Graniastosłup o podstawie m-kąta ma 2m wierzchołków i m+2 ściany.","Z warunku 2m = 2(n+1), czyli m = n+1.","Graniastosłup ma więc m+2 = n+3 ściany, a ostrosłup n+1.","Odpowiedź: graniastosłup ma o 2 ściany więcej."],
 "Nie wystarczy sprawdzić jednego przykładu. Użyj litery n, żeby objąć wszystkie ostrosłupy naraz.");
-t(1,2,'szufladki podzielnosc',1,"Masz 111 liczb. Pokaż, że da się wybrać 11 z nich tak, żeby ich suma dzieliła się przez 11.",
+t(1,2,'szufladki podzielnosc',1,"Masz 111 dodatnich liczb całkowitych. Pokaż, że da się wybrać 11 z nich tak, żeby ich suma dzieliła się przez 11.",
 ["Co wiesz o sumie 11 liczb, które dają taką samą resztę z dzielenia przez 11?","Podziel liczby na grupy według reszty z dzielenia przez 11. Ile jest takich grup?","Grup jest 11, a liczb 111 = 11·10 + 1. Ile liczb musi być w którejś grupie?"],
 ["Możliwych reszt z dzielenia przez 11 jest 11: od 0 do 10. To nasze szufladki.","Gdyby w każdej szufladce było najwyżej 10 liczb, razem byłoby ich najwyżej 110. A jest 111.","Więc w pewnej szufladce jest co najmniej 11 liczb o tej samej reszcie r.","Suma tych 11 liczb daje taką resztę jak 11·r, czyli 0. Dzieli się przez 11."],
 "Wyjaśnij, dlaczego suma 11 liczb o tej samej reszcie dzieli się przez 11. Samo „z zasady szufladkowej” to za mało.");
@@ -64,7 +64,7 @@ t(1,4,'pierwsze podzielnosc algebra',2,"Dla jakich dodatnich całkowitych n licz
 ["Policz kilka pierwszych: 14 − 9, 14² − 9, 14³ − 9. Co widzisz?","Dla n nieparzystego popatrz na ostatnią cyfrę. Dla n parzystego pomyśl o wzorze a² − b².","Dla n = 2k: 14ⁿ − 9 = (14ᵏ − 3)(14ᵏ + 3)."],
 ["Dla n = 1 mamy 14 − 9 = 5, liczba pierwsza.","Jeśli n jest nieparzyste, to 14ⁿ kończy się cyfrą 4, więc 14ⁿ − 9 kończy się cyfrą 5. Dla n ≥ 3 jest to liczba podzielna przez 5 i większa od 5, czyli złożona.","Jeśli n = 2k, to 14ⁿ − 9 = (14ᵏ − 3)(14ᵏ + 3). Oba czynniki są większe od 1 (pierwszy to co najmniej 11), więc liczba jest złożona.","Odpowiedź: tylko n = 1."],
 "Żeby liczba była złożona, OBA czynniki muszą być większe od 1. Zawsze to napisz.");
-t(1,5,'pola nierownosci',3,"Sześciokąt ma kąty A = 90°, B = 128°, C = 142°, D = 90°. Pokaż, że jego pole jest mniejsze niż połowa AD².",
+t(1,5,'pola nierownosci',3,"Sześciokąt wypukły ABCDEF ma kąty A = 90°, B = 128°, C = 142°, D = 90°. Pokaż, że jego pole jest mniejsze niż połowa AD².",
 ["128° + 142° = 270°. Co się stanie, gdy przedłużysz boki AB i DC, aż się przetną?","Proste AB i DC przecinają się w P pod kątem prostym. Podobnie proste AF i DE w punkcie Q. Jaką figurą jest APDQ?","APDQ to prostokąt o przekątnej AD, a sześciokąt jest w środku. Jakie największe pole ma prostokąt o danej przekątnej?"],
 ["Przedłuż AB i DC do przecięcia w punkcie P. Kąty przy B i C w trójkącie PBC to 52° i 38°, więc kąt P = 90°.","Suma kątów sześciokąta to 720°, więc kąty E i F mają razem 270°. Tak samo AF i DE przecinają się w Q pod kątem prostym.","Czworokąt APDQ ma kąty proste przy A, P, D, Q, więc to prostokąt o przekątnej AD. Sześciokąt to ten prostokąt bez dwóch rogów, więc ma mniejsze pole.","Jeśli boki prostokąta to x i y, to x² + y² = AD². Z (x − y)² ≥ 0 wynika xy ≤ (x² + y²)/2 = AD²/2.","Pole sześciokąta < xy ≤ ½·AD²."],
 "Dwa kąty o sumie 270° to sygnał: przedłuż boki, a dostaniesz kąt prosty.");
@@ -73,15 +73,15 @@ t(2,1,'algebra nierownosci',2,"Znajdź wszystkie liczby rzeczywiste a, b, c, dla
 ["Masz kwadraty i zwykłe litery. Spróbuj ułożyć z nich pełne kwadraty, np. (a − 1)².","Pomnóż drugie równanie przez 2 i odejmij od pierwszego.","Wyjdzie (a − 1)² + (b − 2)² + (c − 4)² = 0. Kiedy suma kwadratów jest zerem?"],
 ["Pierwsze równanie minus 2 razy drugie: a² − 2a + b² − 4b + c² − 8c = 23 − 44 = −21.","Dodaj 21 = 1 + 4 + 16: (a − 1)² + (b − 2)² + (c − 4)² = 0.","Suma kwadratów jest zerem tylko wtedy, gdy każdy jest zerem. Więc a = 1, b = 2, c = 4.","Sprawdzenie: 1 + 4 + 16 = 21, a powinno być 23. Nie pasuje!","Odpowiedź: takich liczb nie ma."],
 "Pułapka! Bez sprawdzenia wyniku podasz złą odpowiedź. Zawsze wstaw wynik do treści zadania.");
-t(2,2,'okregi katy',2,"Sześciokąt ma wszystkie kąty po 120°, ale nie musi być foremny. Pokaż, że symetralne boków AB, CD i EF przecinają się w jednym punkcie.",
+t(2,2,'okregi katy',2,"Sześciokąt ABCDEF ma wszystkie kąty po 120°, ale nie musi być foremny. Pokaż, że symetralne boków AB, CD i EF przecinają się w jednym punkcie.",
 ["Przedłuż boki FA, BC i DE. Jaka figura powstanie?","Przy bokach AB, CD, EF powstają małe trójkąty o kątach 60°, 60°, 60°.","W trójkącie równobocznym symetralna boku jest też dwusieczną kąta. Co wiesz o trzech dwusiecznych trójkąta?"],
 ["Proste FA, BC, DE wyznaczają duży trójkąt PQR.","Kąty zewnętrzne sześciokąta mają 60°, więc trójkąty ABP, CDQ, EFR są równoboczne.","Symetralna AB jest więc dwusieczną kąta P w trójkącie PQR. Tak samo symetralne CD i EF są dwusiecznymi kątów Q i R.","Trzy dwusieczne trójkąta zawsze przecinają się w jednym punkcie. Koniec."],
 "Nie zakładaj, że sześciokąt jest foremny. Równe kąty nie oznaczają równych boków.");
-t(2,3,'turnieje szufladki',2,"Masz 6 punktów i 10 odcinków między nimi. Pokaż, że gdzieś powstał trójkąt.",
+t(2,3,'turnieje szufladki',2,"W przestrzeni jest 6 punktów (żadne 4 nie leżą na jednej płaszczyźnie) i 10 odcinków między nimi. Pokaż, że gdzieś powstał trójkąt.",
 ["Ile odcinków wychodzi średnio z jednego punktu? Każdy odcinek ma 2 końce.","Z pewnego punktu A wychodzą co najmniej 4 odcinki, np. do B, C, D, E.","Został jeszcze punkt F. Ile odcinków może z niego wychodzić? Czy to wystarczy, żeby dobić do 10?"],
 ["Odcinków jest 10, więc końców 20. Gdyby z każdego z 6 punktów wychodziły najwyżej 3 odcinki, końców byłoby najwyżej 18. Więc z pewnego punktu A wychodzą co najmniej 4.","Niech A łączy się z B, C, D, E. Szósty punkt to F.","Załóżmy, że żadne dwa z punktów B, C, D, E nie są połączone. Wtedy każdy odcinek ma koniec w A lub F.","Z F wychodzi najwyżej 5 odcinków, a z A do B, C, D, E są 4. Razem najwyżej 9, a jest 10. Sprzeczność.","Więc pewne dwa z B, C, D, E są połączone i razem z A tworzą trójkąt."],
 "„Żadne cztery na jednej płaszczyźnie” znaczy tylko, że trójkąty są prawdziwe (niespłaszczone). Nie daj się wystraszyć przestrzeni.");
-t(2,4,'parzystosc istnieje',1,"Czy liczba (a+b)(b+c)(c+d)(d+a) może się kończyć cyframi 10?",
+t(2,4,'parzystosc istnieje',1,"Liczby a, b, c, d są dodatnie i całkowite. Czy liczba (a+b)(b+c)(c+d)(d+a) może się kończyć cyframi 10?",
 ["Przez co dzieli się liczba zakończona na 10, a przez co na pewno się nie dzieli?","Dzieli się przez 2, ale nie przez 4. Ile czynników może być parzystych?","Policz sumę czterech nawiasów. Czy może być nieparzysta?"],
 ["Liczba z końcówką 10 jest parzysta, ale nie dzieli się przez 4.","Więc dokładnie jeden z czterech nawiasów jest parzysty, a trzy są nieparzyste.","Wtedy suma nawiasów byłaby nieparzysta.","Ale (a+b)+(b+c)+(c+d)+(d+a) = 2(a+b+c+d) jest parzysta. Sprzeczność.","Odpowiedź: nie istnieją takie liczby."],
 "Gdy każda litera pojawia się 2 razy, suma wszystkiego jest parzysta. To bardzo częsty trik.");
@@ -95,7 +95,7 @@ t(3,1,'algebra',2,"Liczby dodatnie a, b spełniają (a+b)/2 = √(ab+3). Pokaż,
 ["Podnieś do kwadratu i pomnóż przez 4: a² + 2ab + b² = 4ab + 12.","Stąd a² − 2ab + b² = 12, czyli (a − b)² = 12.","Więc |a − b| = √12 = 2√3, a to liczba niewymierna.","Gdyby a i b były wymierne, ich różnica też byłaby wymierna. Sprzeczność."],
 "Różnica liczb wymiernych jest wymierna, ale suma dwóch niewymiernych może być wymierna (√2 + (−√2) = 0). Uważaj, w którą stronę idzie wniosek.");
 t(3,2,'szufladki tablice',2,"W tabeli 4×4 są zera i jedynki. Liczymy sumy w wierszach, kolumnach i na przekątnych. Pokaż, że pewne trzy sumy są równe.",
-["Ile jest sum? Jakie wartości może mieć jedna suma?","10 sum, 5 możliwych wartości (0–4). Co by było, gdyby żadna wartość nie wystąpiła 3 razy?","Każda wystąpiłaby dokładnie 2 razy. Czy mogą być naraz dwie sumy 4 i dwie sumy 0?"],
+["Ile jest sum? Jakie wartości może mieć jedna suma?","10 sum, 5 możliwych wartości (0–4). Co by było, gdyby żadna wartość nie wystąpiła 3 razy?","Każda wystąpiłaby dokładnie 2 razy. Narysuj dwie linie z samych jedynek i dwie z samych zer. Jakie sumy mają linie, które je przecinają?"],
 ["Sum jest 10 (4 wiersze, 4 kolumny, 2 przekątne), a wartości 5: 0, 1, 2, 3, 4.","Załóżmy, że żadna wartość nie wystąpiła 3 razy. Wtedy każda wystąpiła dokładnie 2 razy, w tym suma 4 i suma 0.","Linia z samych jedynek i linia z samych zer nie mogą mieć wspólnego pola. Gdyby sumę 4 dała przekątna, to przecina ona każdy wiersz i każdą kolumnę, więc zero mogłoby być tylko na drugiej przekątnej, czyli tylko raz. Sprzeczność (podobnie, gdy suma 0 jest na przekątnej).","Więc te cztery linie są równoległe, np. dwie kolumny jedynek i dwie kolumny zer. Wtedy każdy wiersz ma sumę 2, a to cztery równe sumy. Sprzeczność."],
 "Gdy szufladki wychodzą „na styk” (10 rzeczy, 5 szufladek), zbadaj skrajne wartości: największą i najmniejszą.");
 t(3,3,'pola',2,"Punkt S jest wewnątrz sześciokąta foremnego ABCDEF. Pokaż, że trójkąty ABS, CDS i EFS mają razem połowę pola sześciokąta.",
@@ -127,7 +127,7 @@ t(4,4,'turnieje zliczanie',1,"50 graczy, każdy grał z każdym, bez remisów. C
 ["Ile było wszystkich meczów?","50·49/2 = 1225. Ile to musi być wygranych na osobę?","Czy 1225 dzieli się przez 50?"],
 ["Meczów było 50·49/2 = 1225 i w każdym była dokładnie jedna wygrana.","Gdyby każdy wygrał k meczów, to 50·k = 1225.","1225 nie dzieli się przez 50 (nawet nie jest parzyste). Sprzeczność.","Odpowiedź: nie, to niemożliwe."],
 "Liczba meczów „każdy z każdym” to n(n−1)/2. Zapamiętaj ten wzór.");
-t(4,5,'bryly',3,"Ostrosłup prawidłowy sześciokątny przecięto płaszczyzną. Pokaż, że przekątne AD, BE, CF przekroju przecinają się w jednym punkcie.",
+t(4,5,'bryly',3,"Ostrosłup prawidłowy sześciokątny przecięto płaszczyzną przez wszystkie krawędzie boczne i powstał sześciokąt ABCDEF. Pokaż, że przekątne AD, BE, CF przekroju przecinają się w jednym punkcie.",
 ["Punkt wspólny musi być w jakimś szczególnym miejscu. Co w ostrosłupie jest „pośrodku”?","Popatrz na wysokość ostrosłupa. W jakim punkcie P przecina płaszczyznę przekroju?","Punkty A i D leżą na przeciwległych krawędziach bocznych. Wysokość leży z nimi w jednej płaszczyźnie."],
 ["Niech S to wierzchołek, a P to punkt, w którym wysokość ostrosłupa przecina płaszczyznę przekroju.","A i D leżą na przeciwległych krawędziach, więc płaszczyzna ADS zawiera wysokość ostrosłupa.","Punkt P leży w płaszczyźnie ADS i w płaszczyźnie przekroju. Wspólną częścią tych płaszczyzn jest prosta AD, więc P leży na AD.","Tak samo P leży na BE i na CF. To szukany punkt."],
 "Żeby pokazać, że trzy proste mają wspólny punkt, wskaż konkretny punkt i sprawdź każdą prostą.");
@@ -136,11 +136,11 @@ t(5,1,'nierownosci',2,"Jest 21 liczb. Suma dowolnych 11 jest większa od sumy po
 ["Wybierz jedną liczbę x₁ i użyj warunku dwa razy, za każdym razem inaczej.","Raz weź x₁ z jedną dziesiątką, a raz z drugą. Dodaj nierówności stronami.","Wszystko oprócz x₁ się skróci."],
 ["Niech x to dowolna z liczb, a pozostałe 20 podziel na dwie dziesiątki o sumach P i Q.","Z warunku: x + P > Q oraz x + Q > P.","Dodajemy stronami: 2x + P + Q > P + Q, więc 2x > 0.","Zatem x > 0. Liczba x była dowolna, więc wszystkie są dodatnie."],
 "Warunek działa dla KAŻDEGO wyboru, więc możesz go użyć kilka razy i dodać wyniki.");
-t(5,2,'przystawanie katy',2,"Trapez ma przy podstawie AB kąty po 60°, a na BC jest punkt E, że EB = CD. Pokaż, że BD = AE.",
-["Przedłuż ramiona AD i BC, aż się przetną w P. Jakie trójkąty powstaną?","ABP i DCP są równoboczne. Więc CP = CD = EB.","Porównaj trójkąty ABE i BAC albo APC i ABE."],
-["Proste AD i BC przecinają się w P. Trójkąty ABP i DCP mają kąty po 60°, więc są równoboczne.","Stąd PC = CD = EB oraz AP = AB.","Trójkąty APC i ABE: AP = AB, kąt P = kąt B = 60°, PC = BE. Są przystające (bok–kąt–bok), więc AC = AE.","Trapez ma równe kąty przy podstawie, więc jest równoramienny i AC = BD.","Zatem BD = AC = AE."],
+t(5,2,'przystawanie katy',2,"Trapez ABCD ma przy dłuższej podstawie AB kąty po 60°, a CD < BC. Na boku BC jest punkt E, że EB = CD. Pokaż, że BD = AE.",
+["Przedłuż ramiona AD i BC, aż się przetną w P. Jakie trójkąty powstaną?","ABP i DCP są równoboczne. Więc PD = CD = EB oraz PB = AB.","Porównaj trójkąty BPD i ABE. Jakie mają boki i kąt między nimi?"],
+["Proste AD i BC przecinają się w P. Trójkąty ABP i DCP mają kąty po 60°, więc są równoboczne.","Stąd PD = CD = EB oraz PB = AB.","Trójkąty BPD i ABE: PB = AB, kąt BPD = kąt ABE = 60°, PD = BE. Są przystające (bok–kąt–bok).","Zatem BD = AE."],
 "Kąty 60° = „dorysuj trójkąt równoboczny”. Przedłużenie ramion trapezu to pierwsza rzecz do sprawdzenia.");
-t(5,3,'pierwsze podzielnosc',2,"Dla jakich n obie liczby n²+n+1 oraz n²+n+3 są pierwsze?",
+t(5,3,'pierwsze podzielnosc',2,"Dla jakich dodatnich całkowitych n obie liczby n²+n+1 oraz n²+n+3 są pierwsze?",
 ["Policz dla n = 1, 2, 3, 4, 5. Przez co dzielą się te złożone?","Zbadaj reszty n z dzielenia przez 3.","Reszta 0 lub 2: druga liczba dzieli się przez 3. Reszta 1: pierwsza."],
 ["n = 1: liczby 3 i 5, obie pierwsze.","Niech n ≥ 2. Jeśli n daje resztę 0 lub 2 z dzielenia przez 3, to n(n+1) dzieli się przez 3, więc n²+n+3 też. Jest większe od 3, więc złożone.","Jeśli n daje resztę 1, to n²+n+1 daje taką resztę jak 1+1+1 = 3, czyli 0. Dla n ≥ 2 jest większe od 3, więc złożone.","Odpowiedź: tylko n = 1."],
 "Zadanie o liczbach pierwszych? Zacznij od reszt z dzielenia przez 2 i przez 3. Pamiętaj, że samo 3 jest pierwsze.");
@@ -153,15 +153,15 @@ t(5,5,'bryly istnieje',3,"Czy istnieje ostrosłup czworokątny, w którym każda
 ["Tak, istnieje. Weź czworokąt ABCD z kątami prostymi BAD, ADC i ACB, a punkt S dokładnie nad A (SA prostopadła do podstawy).","SA ⊥ AB, bo SA jest pionowa.","AD ⊥ AB i AD ⊥ SA, więc AD jest prostopadła do całej płaszczyzny ABS, w tym do SB.","BC ⊥ AC i BC ⊥ SA, więc BC ⊥ SC.","CD ⊥ AD i CD ⊥ SA, więc CD ⊥ SD.","Każda krawędź boczna ma swoją prostopadłą krawędź podstawy."],
 "Pytanie „czy istnieje?” z odpowiedzią TAK: podaj przykład i sprawdź wszystkie warunki.");
 
-t(6,1,'pola',2,"W pięciokącie ABCDE pięć trójkątów (ABD, BCE, CDA, DEB, EAC) ma równe pola. Pokaż, że każda przekątna jest równoległa do jakiegoś boku.",
+t(6,1,'pola',2,"W pięciokącie wypukłym ABCDE pięć trójkątów (ABD, BCE, CDA, DEB, EAC) ma równe pola. Pokaż, że każda przekątna jest równoległa do jakiegoś boku.",
 ["Które dwa z tych trójkątów mają wspólny bok?","ABD i CDA mają wspólny bok AD i równe pola. Co wiesz o ich wysokościach?","B i C są w tej samej odległości od prostej AD, po tej samej stronie."],
 ["Trójkąty ABD i CDA mają wspólną podstawę AD i równe pola, więc ich wysokości na AD są równe.","B i C leżą po tej samej stronie prostej AD i w tej samej odległości od niej, więc BC ∥ AD.","Dla pozostałych czterech przekątnych robisz to samo z inną parą trójkątów."],
 "Równe pola + wspólna podstawa = równe wysokości = proste równoległe. Działa też w drugą stronę.");
-t(6,2,'podzielnosc algebra',1,"a² dzieli się przez a+b. Pokaż, że b² też dzieli się przez a+b.",
+t(6,2,'podzielnosc algebra',1,"Liczby a i b są dodatnie i całkowite, a a² dzieli się przez a+b. Pokaż, że b² też dzieli się przez a+b.",
 ["Jaki wzór łączy a², b² i a+b?","b² − a² = (b − a)(b + a).","Zapisz b² jako sumę dwóch liczb podzielnych przez a+b."],
 ["b² = a² + (b² − a²) = a² + (b − a)(a + b).","a² dzieli się przez a+b z założenia.","(b − a)(a + b) oczywiście dzieli się przez a+b.","Suma dwóch takich liczb też się dzieli, więc b² dzieli się przez a+b."],
 "Nie wolno „skracać” podzielności jak ułamków. Zapisz liczbę jako sumę podzielnych kawałków.");
-t(6,3,'turnieje skrajny',2,"Gracze siedzą przy okrągłym stole i każdy wygrał z sąsiadem po lewej. Pokaż, że są A, B, C: A wygrał z B, B z C, C z A.",
+t(6,3,'turnieje skrajny',2,"W turnieju każdy grał z każdym, bez remisów. Gracze (co najmniej 4) siedzą przy okrągłym stole i każdy wygrał z sąsiadem po lewej. Pokaż, że są A, B, C: A wygrał z B, B z C, C z A.",
 ["Masz duże kółko wygranych. Chcesz małe, z 3 osób. Jak je zmniejszać?","Popatrz na trzy kolejne osoby, np. Aₙ₋₁, Aₙ, A₁. Kto wygrał w meczu A₁ z Aₙ₋₁?","Jeśli wygrał A₁, masz trójkę. Jeśli Aₙ₋₁, to odeślij Aₙ od stołu i kółko dalej działa."],
 ["Ustawmy graczy tak, że A₁ wygrał z A₂, A₂ z A₃, …, Aₙ z A₁.","Sprawdź mecz A₁ z Aₙ₋₁. Jeśli A₁ wygrał, to trójka A₁, Aₙ₋₁, Aₙ jest dobra.","Jeśli Aₙ₋₁ wygrał z A₁, usuń Aₙ. Pozostali dalej tworzą kółko wygranych, ale mniejsze o 1.","Powtarzaj. Albo po drodze znajdziesz dobrą trójkę, albo przy stole zostaną 3 osoby i one tworzą dobrą trójkę."],
 "Zmniejszaj problem krok po kroku i powiedz, dlaczego to musi się kiedyś skończyć.");
@@ -190,9 +190,9 @@ t(7,4,'nierownosci algebra',2,"Liczby a, b, c są od 0 do 1. Kiedy a + b + c = a
 ["Porównaj a z ab, b z bc, c z ca. Co jest większe?","a − ab = a(1 − b). Czy to może być ujemne?","Suma a(1−b) + b(1−c) + c(1−a) = 0. Każdy składnik jest ≥ 0."],
 ["Przenieś wszystko na lewo: a(1 − b) + b(1 − c) + c(1 − a) = 0.","Liczby są od 0 do 1, więc każdy składnik jest ≥ 0. Suma jest zerem, więc każdy składnik jest zerem.","Jeśli a = 0, to z c(1 − a) = 0 mamy c = 0, a z b(1 − c) = 0 mamy b = 0.","Jeśli a ≠ 0, to z pierwszego b = 1, potem c = 1, potem a = 1.","Odpowiedź: (0,0,0) i (1,1,1)."],
 "Suma liczb nieujemnych równa 0 oznacza, że każda jest zerem. Świetne narzędzie!");
-t(7,5,'okregi katy',3,"W czworokącie ABCD kąt A + kąt C = kąt B. O to środek okręgu opisanego na ABC. Pokaż, że O jest tak samo daleko od prostych AD i CD.",
+t(7,5,'okregi katy',3,"W czworokącie wypukłym ABCD kąt A + kąt C = kąt B. O to środek okręgu opisanego na ABC. Pokaż, że O jest tak samo daleko od prostych AD i CD.",
 ["Kąt B można podzielić na dwa kawałki: równy kątowi A i równy kątowi C.","Poprowadź z B prostą, która odcina kąt równy A. Powstaną dwa trójkąty równoramienne.","O leży na symetralnych AB i BC, a one są dwusiecznymi kątów w nowych trójkątach."],
-["Poprowadź z B półprostą dzielącą kąt B na kąt równy A (przy AB) i kąt równy C (przy BC). Przecina ona prostą AD w E, a CD w F.","Trójkąty ABE i BCF są równoramienne (równe kąty przy podstawach AB i BC).","Symetralna AB jest dwusieczną kąta AEB, a symetralna BC dwusieczną kąta BFC. O leży na obu.","Jeśli E i F to różne punkty, O leży na dwusiecznych dwóch kątów trójkąta DEF, więc jest środkiem okręgu wpisanego w ten trójkąt. Jest więc równo odległy od AD i CD.","Jeśli E = F, to oba punkty to D i O = D, więc odległości są równe 0. Wersja dla kątów rozwartych jest podobna."],
+["Poprowadź z B półprostą dzielącą kąt B na kąt równy A (przy AB) i kąt równy C (przy BC). Przecina ona prostą AD w E, a CD w F.","Trójkąty ABE i BCF są równoramienne (równe kąty przy podstawach AB i BC).","Symetralna AB jest dwusieczną kąta AEB, a symetralna BC dwusieczną kąta BFC. O leży na obu.","Jeśli E i F to różne punkty, O leży na dwusiecznych dwóch kątów trójkąta DEF, więc jest środkiem okręgu wpisanego w ten trójkąt. Jest więc równo odległy od AD i CD.","Jeśli E = F, to oba punkty to D i O = D, więc odległości są równe 0. Tak jest, gdy kąty A i C są ostre. Gdy jeden z nich nie jest ostry, dowód jest podobny (oficjalne rozwiązanie też pokazuje tylko przypadek kątów ostrych)."],
 "Warunek „kąt + kąt = kąt” podpowiada: podziel duży kąt na dwie części.");
 t(8,1,'nierownosci',1,"Znajdź liczby całkowite a < b < 2013, których suma to 4020.",
 ["Ile to jest 4020 : 2?","Większa liczba musi być większa od połowy sumy.","2010 < b < 2013. Jakie liczby całkowite pasują?"],
@@ -208,7 +208,7 @@ t(8,3,'nierownosci',1,"Liczby a, b są między 0 a 1. Pokaż, że a√b + b√a 
 "Dla liczb od 0 do 1 pierwiastek POWIĘKSZA, a kwadrat ZMNIEJSZA. Odwrotnie niż dla liczb większych od 1.");
 t(8,4,'istnieje skrajny',3,"Malujemy punkty płaszczyzny tak, żeby na każdej prostej były najwyżej 2 kolory. Ile najwięcej kolorów można użyć?",
 ["Spróbuj z 3 kolorami. Zacznij od jednego punktu i jednej prostej.","Czy da się 4? Weź 4 punkty różnych kolorów i połącz je w pary.","Znajdź punkt wspólny dwóch prostych, które mają zupełnie inne kolory."],
-["3 się da: punkt A na czerwono, reszta prostej k przez A na zielono, cała reszta płaszczyzny na niebiesko. Prosta k ma 2 kolory. Inna prosta przez A ma czerwony i niebieski. Prosta nieprzechodząca przez A ma co najwyżej zielony i niebieski.","4 się nie da. Załóżmy, że są punkty C, Z, N, P w 4 różnych kolorach.","Jeśli proste CZ i NP się przecinają w X, to X musi mieć kolor C lub Z i jednocześnie kolor N lub P. Sprzeczność.","Jeśli CZ ∥ NP, to punkty tworzą trapez i przecinają się jego przekątne. Dla nich jest taka sama sprzeczność.","Odpowiedź: 3 kolory."],
+["3 się da: punkt A na czerwono, reszta prostej k przez A na zielono, cała reszta płaszczyzny na niebiesko. Prosta k ma 2 kolory. Inna prosta przez A ma czerwony i niebieski. Prosta nieprzechodząca przez A ma co najwyżej zielony i niebieski.","4 się nie da. Załóżmy, że są punkty C, Z, N, P w 4 różnych kolorach. Żadne trzy nie leżą na jednej prostej, bo prosta miałaby 3 kolory.","Jeśli proste CZ i NP się przecinają w X, to X musi mieć kolor C lub Z i jednocześnie kolor N lub P. Sprzeczność.","Jeśli CZ ∥ NP, to punkty są wierzchołkami trapezu (albo równoległoboku) i przecinają się jego przekątne. Dla nich jest taka sama sprzeczność.","Odpowiedź: 3 kolory."],
 "„Największa możliwa liczba” = przykład dla 3 + dowód, że 4 nie działa. Pamiętaj też o prostych równoległych.");
 t(8,5,'pierwsze algebra',3,"Znajdź liczby pierwsze p, q, dla których p² + pq + q² jest kwadratem liczby całkowitej.",
 ["Zapisz p² + pq + q² = a². Brakuje jeszcze jednego pq do pełnego kwadratu.","(p + q)² − a² = pq. Użyj wzoru na różnicę kwadratów.","(p+q+a)(p+q−a) = pq. Jakie dzielniki ma pq, gdy p i q są pierwsze?"],
@@ -219,7 +219,7 @@ t(9,1,'parzystosc algebra istnieje',2,"Czy istnieją nieparzyste dodatnie a, b, 
 ["Pozbądź się pierwiastków. Podnieś obie strony do kwadratu.","Zostanie √((a−c)(b−c)) = c. Podnieś jeszcze raz.","(a−c)(b−c) = c². Sprawdź parzystość obu stron."],
 ["Podnosimy do kwadratu: a − c + b − c + 2√((a−c)(b−c)) = a + b.","Po skróceniu: √((a−c)(b−c)) = c, czyli (a−c)(b−c) = c².","a, b, c są nieparzyste, więc a−c i b−c są parzyste. Lewa strona jest parzysta.","c² jest nieparzyste. Sprzeczność.","Odpowiedź: nie istnieją."],
 "Słowo „nieparzyste” w treści to prawie zawsze wskazówka: sprawdź parzystość obu stron.");
-t(9,2,'pola',1,"W trapezie M i N to środki podstaw, a P leży na MN. Pokaż, że trójkąty ADP i BCP mają równe pola.",
+t(9,2,'pola',1,"W trapezie ABCD punkty M i N to środki podstaw AB i CD, a P leży na MN. Pokaż, że trójkąty ADP i BCP mają równe pola.",
 ["Odcinek MN dzieli trapez na dwa mniejsze trapezy. Porównaj ich pola.","Porównaj też trójkąty AMP i BMP oraz DNP i CNP.","Od równych pól odejmij równe pola."],
 ["Trapezy AMND i BMNC mają równe podstawy (AM = BM, DN = CN) i tę samą wysokość, więc równe pola.","[AMP] = [BMP], bo AM = BM i wspólna wysokość z P. Tak samo [DNP] = [CNP].","[ADP] = [AMND] − [AMP] − [DNP].","[BCP] = [BMNC] − [BMP] − [CNP]. Wszystkie kawałki są równe, więc [ADP] = [BCP]."],
 "Trudne pole policz jako „duża figura minus łatwe kawałki”.");
@@ -227,11 +227,11 @@ t(9,3,'parzystosc zliczanie tablice',1,"W tabeli 9×9 są liczby całkowite doda
 ["Dodaj wszystkie 18 sum. Ile razy liczysz każde pole?","Suma 18 sum to 2 razy suma całej tabeli, więc jest parzysta.","Ile jest liczb nieparzystych wśród 18 kolejnych?"],
 ["Suma wszystkich 18 sum to podwojona suma liczb w tabeli, bo każde pole jest w jednym wierszu i jednej kolumnie. Jest parzysta.","Wśród 18 kolejnych liczb jest dokładnie 9 nieparzystych, więc ich suma jest nieparzysta.","Sprzeczność. Odpowiedź: nie może."],
 "Tabela + sumy w wierszach i kolumnach? Od razu pomyśl: suma wierszy = suma kolumn = suma wszystkiego.");
-t(9,4,'skrajny',3,"Punkty są pomalowane na 3 kolory, żadne 3 nie leżą na prostej. Pokaż, że istnieje trójkąt o wierzchołkach w 3 różnych kolorach, pusty w środku.",
+t(9,4,'skrajny',3,"Punkty są pomalowane na 3 kolory (każdy jest użyty), żadne 3 nie leżą na prostej. Pokaż, że istnieje trójkąt o wierzchołkach w 3 różnych kolorach, pusty w środku.",
 ["Trójkątów trójkolorowych może być dużo. Który wybrać, żeby był pusty?","Wybierz ten o najmniejszym polu.","Co, jeśli w środku jest punkt P? Ma on kolor jednego z wierzchołków. Zamień go z tym wierzchołkiem."],
 ["Każdy kolor jest użyty, więc istnieje jakiś trójkąt trójkolorowy. Takich trójkątów jest skończenie wiele, więc wybierz ten o najmniejszym polu: ABC.","Załóżmy, że w środku jest punkt P. Ma on kolor któregoś wierzchołka, np. A.","Wtedy trójkąt PBC też jest trójkolorowy, a ma mniejsze pole. Sprzeczność z wyborem.","Więc ABC jest pusty w środku."],
 "„Weź najmniejszy” to potężny trik. Potem pokaż, że gdyby coś było źle, istniałby jeszcze mniejszy.");
-t(9,5,'okregi katy',3,"D to środek AB, E to środek CD. Pokaż, że jeśli kąt CAE = kąt BCD, to AC = CD.",
+t(9,5,'okregi katy',3,"W trójkącie ABC punkt D to środek AB, a E to środek odcinka CD. Pokaż, że jeśli kąt CAE = kąt BCD, to AC = CD.",
 ["W zadaniu są dwa środki. Dorysuj trzeci: F, środek AC.","DF ∥ BC, więc kąt BCD = kąt FDC. A EF ∥ AD.","Kąty FAE i FDE są równe. Co to mówi o punktach A, D, E, F?"],
 ["Niech F to środek AC. Odcinek DF łączy środki boków, więc DF ∥ BC i kąt FDC = kąt BCD = kąt CAE.","Więc kąt FAE = kąt FDE. A i D leżą po tej samej stronie prostej EF, więc punkty A, D, E, F leżą na jednym okręgu.","EF łączy środki boków AC i CD w trójkącie ACD, więc EF ∥ AD. Czworokąt ADEF to trapez wpisany w okrąg, czyli równoramienny.","Stąd AF = DE, czyli ½AC = ½CD. Zatem AC = CD."],
 "Widzisz środek boku? Dorysuj drugi środek i skorzystaj z linii środkowej (równoległa do boku i 2 razy krótsza).");
@@ -240,7 +240,7 @@ t(10,1,'algebra',1,"Liczby dodatnie: a + b = c + d i ac = bd. Pokaż, że a = d 
 ["Dodaj do obu stron równości ac = bd coś, co pozwoli użyć sumy.","Dodaj ad: ac + ad = bd + ad.","a(c + d) = d(a + b). A sumy w nawiasach są równe."],
 ["Do ac = bd dodajemy ad: ac + ad = bd + ad.","Czyli a(c + d) = d(a + b).","c + d = a + b i jest to liczba dodatnia, więc możemy przez nią podzielić: a = d.","Wtedy z a + b = c + d zostaje b = c."],
 "Zanim podzielisz przez wyrażenie, napisz, dlaczego nie jest zerem. Tu: bo liczby są dodatnie.");
-t(10,2,'okregi przystawanie',3,"Na bokach BC i AC leżą D i E, że AE = BD. Pokaż, że symetralne AB i DE przecinają się na okręgu opisanym na ABC.",
+t(10,2,'okregi przystawanie',3,"W trójkącie ABC jest AC < BC. Na bokach BC i AC leżą D i E, że AE = BD. Pokaż, że symetralne AB i DE przecinają się na okręgu opisanym na ABC.",
 ["Nazwij punkt, zanim go zbadasz: niech M to punkt przecięcia symetralnej AB z okręgiem (po stronie C).","Musisz pokazać, że M leży na symetralnej DE, czyli że ME = MD.","Porównaj trójkąty AEM i BDM. Kąty przy A i B opierają się na tym samym łuku."],
 ["Niech M leży na okręgu i na symetralnej AB, po tej samej stronie AB co C. Wtedy AM = BM.","Kąty CAM i CBM są wpisane i oparte na tym samym łuku CM, więc są równe.","AE = BD z założenia. Trójkąty AEM i BDM są przystające (bok–kąt–bok).","Stąd EM = DM, więc M leży na symetralnej DE. To szukany punkt na okręgu."],
 "Trudno zbadać przecięcie dwóch prostych? Weź punkt na jednej z nich i pokaż, że leży też na drugiej.");
@@ -250,7 +250,7 @@ t(10,3,'parzystosc szufladki',1,"Na ścianach sześcianu są liczby całkowite, 
 "Nie licz tej samej krawędzi dwa razy. Dlatego wybieramy wierzchołki bez wspólnych krawędzi.");
 t(10,4,'pierwsze podzielnosc',2,"Liczby pierwsze p > q > r > s są co tyle samo. Pokaż, że p − s dzieli się przez 18.",
 ["Oznacz wspólną różnicę przez a. Ile wynosi p − s?","p − s = 3a, więc trzeba pokazać, że a dzieli się przez 6, czyli przez 2 i przez 3.","Parzystość: q i r są nieparzyste. Dla 3: zbadaj reszty liczb s, s+a, s+2a."],
-["Niech a = p − q = q − r = r − s. Wtedy p − s = 3a. Wystarczy pokazać, że 6 dzieli a.","q i r są większe od s ≥ 2, więc są nieparzyste. Ich różnica a jest parzysta.","Załóżmy, że 3 nie dzieli a. Wtedy s, s+a, s+2a dają trzy różne reszty z dzielenia przez 3, więc jedna z nich dzieli się przez 3.","Jest pierwsza, więc równa się 3. Gdyby to było r lub q, to s = 2, a wtedy r = 2 + a byłoby parzyste i większe od 2, czyli złożone. Więc s = 3.","Ale wtedy p = 3 + 3a dzieli się przez 3 i jest większe od 3, więc nie jest pierwsze. Sprzeczność.","Zatem a dzieli się przez 2 i 3, czyli przez 6, a p − s = 3a dzieli się przez 18."],
+["Niech a = p − q = q − r = r − s. Wtedy p − s = 3a. Wystarczy pokazać, że 6 dzieli a.","q i r są większe od s ≥ 2, więc są nieparzyste. Ich różnica a jest parzysta.","Załóżmy, że 3 nie dzieli a. Wtedy s, s+a, s+2a dają trzy różne reszty z dzielenia przez 3, więc jedna z nich dzieli się przez 3.","Jest pierwsza, więc równa się 3. To nie może być q, bo r i s to dwie różne liczby pierwsze mniejsze od q, a od 3 mniejsza jest tylko liczba 2. Gdyby r = 3, to s = 2 i a = 1, a wiemy, że a jest parzyste. Więc s = 3.","Ale wtedy p = 3 + 3a dzieli się przez 3 i jest większe od 3, więc nie jest pierwsze. Sprzeczność.","Zatem a dzieli się przez 2 i 3, czyli przez 6, a p − s = 3a dzieli się przez 18."],
 "Pamiętaj o wyjątkach: 2 jest parzysta i pierwsza, a 3 dzieli się przez 3 i jest pierwsza.");
 t(10,5,'pola',3,"P jest wewnątrz trójkąta równobocznego. Proste przez P dzielą go na 6 małych trójkątów. Czy dokładnie 4 z nich mogą mieć równe pola?",
 ["Podziel 6 trójkątów na 3 pary przy bokach. Jeśli 4 są równe, to w pewnej parze oba są równe.","Równe pola AFP i BFP oznaczają AF = BF, czyli CF jest osią symetrii.","Zostają dwa przypadki. W każdym porównaj stosunek pól ze stosunkiem odcinków."],
@@ -269,7 +269,7 @@ t(11,3,'algebra',1,"Liczby spełniają a+b = cd i c+d = ab. Pokaż, że (a+1)(b+
 ["Wymnóż tylko (a+1)(b+1) i użyj warunków.","(a+1)(b+1) = ab + a + b + 1. Zamień ab na c+d.","To samo zrób z (c+1)(d+1). Co zauważasz?"],
 ["(a+1)(b+1) = ab + a + b + 1 = c + d + a + b + 1.","(c+1)(d+1) = cd + c + d + 1 = a + b + c + d + 1.","Oba iloczyny są takie same, więc całość to (a+b+c+d+1)².","Kwadrat liczby nigdy nie jest ujemny. Koniec."],
 "Trzeba pokazać „≥ 0”? Spróbuj zapisać to jako kwadrat.");
-t(11,4,'okregi katy',3,"M to środek AB, a kąt BAC + kąt MCB = 90°. Pokaż, że trójkąt ABC jest równoramienny lub prostokątny.",
+t(11,4,'okregi katy',3,"W trójkącie ABC punkt M to środek AB, a kąt BAC + kąt MCB = 90°. Pokaż, że trójkąt ABC jest równoramienny lub prostokątny.",
 ["W tezie jest „lub”. Załóż, że NIE jest równoramienny i pokaż, że jest prostokątny.","Symetralna AB przecina prostą AC w punkcie D ≠ C. Jaki kąt ma trójkąt MDB przy D?","Kąt MDB = 90° − kąt A = kąt MCB. Punkty B, C, D, M są na jednym okręgu."],
 ["Załóżmy, że AC ≠ BC. Niech D to punkt przecięcia symetralnej AB z prostą AC. Wtedy D ≠ C.","Kąt MDB = kąt MDA = 90° − kąt BAC = kąt MCB.","Punkty C i D widzą odcinek MB pod tym samym kątem (i leżą po tej samej stronie), więc B, C, D, M leżą na jednym okręgu.","Kąt BMD = 90°, więc BD jest średnicą tego okręgu i kąt BCD = 90°.","Zatem kąt ACB = 90° i trójkąt jest prostokątny."],
 "Dowód „X lub Y”: załóż, że nie ma X, i pokaż Y. To w pełni poprawny sposób.");
@@ -286,7 +286,7 @@ t(12,2,'okregi nierownosci',3,"Trapez ma prostopadłe przekątne. Pokaż, że su
 ["Przekątne przecinają się w P pod kątem prostym. Trójkąty ADP i BCP są prostokątne.","Dorysuj środki ramion K i L. Ile wynosi PK w trójkącie prostokątnym? A KL w trapezie?","PK = ½AD, PL = ½BC, KL = ½(AB + CD). Użyj nierówności trójkąta."],
 ["Niech P to przecięcie przekątnych, a K i L to środki ramion AD i BC.","W trójkącie prostokątnym środkowa do przeciwprostokątnej to jej połowa: PK = ½AD i PL = ½BC.","KL łączy środki ramion trapezu, więc KL = ½(AB + CD).","Z nierówności trójkąta PK + PL ≥ KL, czyli ½AD + ½BC ≥ ½(AB + CD).","Mnożymy przez 2 i mamy tezę."],
 "Kąt prosty + środek przeciwprostokątnej = trzy równe odcinki. Zapamiętaj to na całe życie.");
-t(12,3,'podzielnosc pierwsze',3,"a+b dzieli się przez d, a ab dzieli się przez d². Pokaż, że a i b dzielą się przez d.",
+t(12,3,'podzielnosc pierwsze',3,"Liczby a, b, d są dodatnie i całkowite. a+b dzieli się przez d, a ab dzieli się przez d². Pokaż, że a i b dzielą się przez d.",
 ["Dla d = 5 to łatwe. Dlaczego dla d = 6 trzeba uważać? (4·9 dzieli się przez 36)","Rozłóż d na potęgi liczb pierwszych i zbadaj jedną z nich: pᵏ.","ab dzieli się przez p²ᵏ, więc jedna z liczb ma w rozkładzie co najmniej k czynników p."],
 ["Niech pᵏ to jedna z potęg liczb pierwszych w rozkładzie d.","ab dzieli się przez p²ᵏ, więc w a i b jest razem co najmniej 2k czynników p. Któraś z liczb ma ich co najmniej k, np. a. Więc a dzieli się przez pᵏ.","a + b też dzieli się przez pᵏ, więc b = (a + b) − a również.","Tak jest dla każdej potęgi z rozkładu d. Te potęgi nie mają wspólnych dzielników, więc a i b dzielą się przez ich iloczyn, czyli d."],
 "Nie wolno od razu napisać „a lub b dzieli się przez d”. To nieprawda dla d = 6 (a = 4, b = 9).");
@@ -303,7 +303,7 @@ t(13,1,'algebra nierownosci istnieje',1,"Czy istnieją dodatnie a, b, c, x, że 
 ["Wymnóż nawiasy i użyj pierwszej równości, żeby coś skrócić.","Zostanie x² = 2cx − 2ax − 2bx. Podziel przez x.","x = 2(c − a − b). Co jest większe: c czy a + b?"],
 ["Po wymnożeniu i skróceniu a² + b² = c² zostaje x² = 2x(c − a − b).","x > 0, więc dzielimy: x = 2(c − a − b).","Ale (a+b)² = a² + 2ab + b² > c², więc a + b > c i prawa strona jest ujemna.","x miało być dodatnie. Sprzeczność. Odpowiedź: nie istnieją."],
 "a² + b² = c² to Pitagoras: a, b, c są bokami trójkąta, więc a + b > c. Skojarzenie z geometrią pomaga.");
-t(13,2,'pola okregi',2,"K to spodek wysokości z C, a O to środek okręgu opisanego. Pokaż, że czworokąty AKOC i BKOC mają równe pola.",
+t(13,2,'pola okregi',2,"W trójkącie ostrokątnym ABC, gdzie AC ≠ BC, K to spodek wysokości z C, a O to środek okręgu opisanego. Pokaż, że czworokąty AKOC i BKOC mają równe pola.",
 ["O leży na symetralnej AB. Niech M to środek AB. Jak leżą proste CK i OM?","CK ∥ OM, więc trójkąty CKO i CKM mają równe pola.","Pole AKOC zamień na pole trójkąta ACM. Jaka to część ABC?"],
 ["Przyjmijmy AC < BC. Niech M to środek AB. CK i OM są prostopadłe do AB, więc CK ∥ OM.","Trójkąty CKO i CKM mają wspólną podstawę CK i równe wysokości, więc [CKO] = [CKM].","[AKOC] = [AKC] + [CKO] = [AKC] + [CKM] = [ACM].","M to środek AB, więc [ACM] = ½[ABC].","Reszta, czyli [BKOC], też jest połową. Pola są równe."],
 "Równoległe proste pozwalają „przesuwać” wierzchołek trójkąta bez zmiany pola. Trik numer 1 w zadaniach o polach.");
@@ -311,7 +311,7 @@ t(13,3,'algebra podzielnosc',2,"Znajdź całkowite x, y, z: x − yz = 1 oraz xz
 ["Wylicz x z pierwszego równania i wstaw do drugiego.","y(z² + 1) = 2 − z. Więc z² + 1 dzieli 2 − z. Dla dużych z to niemożliwe.","Możesz też podnieść oba równania do kwadratu i dodać: (x² + y²)(1 + z²) = 5."],
 ["Podnosimy oba równania do kwadratu i dodajemy. Wyrazy 2xyz się skracają: (x² + y²)(1 + z²) = 5.","5 = 1·5, więc 1 + z² = 1 albo 1 + z² = 5.","z = 0: wtedy x = 1, y = 2. Pasuje.","z = 2: y·5 = 0, więc y = 0, x = 1. Pasuje.","z = −2: y·5 = 4, y nie jest całkowite.","Odpowiedź: (1, 2, 0) i (1, 0, 2)."],
 "Przy z² = 4 pamiętaj o dwóch możliwościach: z = 2 i z = −2.");
-t(13,4,'okregi katy',3,"W trapezie na przekątnych AC i BD są P i Q, że kąt APD = kąt BQC. Pokaż, że kąt AQD = kąt BPC.",
+t(13,4,'okregi katy',3,"W trapezie ABCD o podstawach AB i CD na przekątnych AC i BD są P i Q, że kąt APD = kąt BQC. Pokaż, że kąt AQD = kąt BPC.",
 ["Zamień podane kąty na kąty przyległe: CPD i CQD.","Kąt CPD = kąt CQD, więc C, D, P, Q leżą na jednym okręgu.","Skorzystaj z równoległości podstaw i pokaż, że A, B, P, Q też leżą na okręgu."],
 ["Kąty CPD i CQD to 180° minus równe kąty, więc są równe. P i Q są po tej samej stronie CD, więc C, D, P, Q leżą na jednym okręgu.","AB ∥ CD, więc kąt ABQ = kąt QDC (naprzemianległe).","Ułożenie 1 (przekątne przecinają się wewnątrz okręgu): kąt QDC = kąt QPC = 180° − kąt APQ, więc kąt ABQ + kąt APQ = 180°. Ułożenie 2 (przecinają się poza okręgiem): kąt QDC = 180° − kąt QPC = kąt APQ, więc kąt ABQ = kąt APQ. W obu przypadkach A, B, P, Q leżą na jednym okręgu.","Z tego okręgu kąt AQB = kąt APB (oparte na tym samym łuku).","Odejmujemy od 180°: kąt AQD = kąt BPC."],
 "Równe kąty „patrzące” na ten sam odcinek z tej samej strony = punkty na jednym okręgu. Trzeba osobno sprawdzić dwa możliwe ułożenia punktów (zobacz rysunki w oficjalnym PDF).");
@@ -324,7 +324,7 @@ t(14,1,'nierownosci algebra',1,"Wiesz, że x² + x ≤ y. Pokaż, że y² + y �
 ["Zacznij od y² + y i podstaw za y coś mniejszego.","y ≥ x² + x, więc y² + y ≥ y² + x² + x.","Kwadraty nie są ujemne."],
 ["Wiemy, że y ≥ x² + x.","Więc y² + y ≥ y² + x² + x.","y² ≥ 0 i x² ≥ 0, więc y² + x² + x ≥ x.","Razem: y² + y ≥ x."],
 "Nie podnoś nierówności do kwadratu, gdy nie znasz znaków! Np. −3 < 1, ale 9 > 1.");
-t(14,2,'pola przystawanie katy',3,"Trapez z kątem prostym przy B. Dwusieczna kąta A przecina BC w P i kąt APD = 45°. Pokaż, że pole APCD = pole ABP.",
+t(14,2,'pola przystawanie katy',3,"Trapez ABCD o podstawach AB i CD ma kąt prosty przy B. Dwusieczna kąta A przecina BC w P i kąt APD = 45°. Pokaż, że pole APCD = pole ABP.",
 ["Masz dwusieczną. Odbij trójkąt APD względem prostej AP.","Na AB znajdź punkt E, że kąt APE = 45°. Wtedy trójkąty APE i APD są przystające.","Zostało pokazać, że trójkąty BEP i CPD są przystające. Policz kąty."],
 ["Na AB weź E takie, że kąt APE = 45°. Trójkąty APE i APD mają wspólny bok AP i równe kąty przy A i P, więc są przystające. Stąd PE = PD.","Kąt EPD = 45° + 45° = 90°, więc kąt BPE + kąt CPD = 90°.","W trójkącie BEP kąt BEP = 90° − kąt BPE = kąt CPD.","Trójkąty prostokątne BEP i CPD mają równe przeciwprostokątne PE = PD i równe kąty, więc są przystające.","[ABP] = [APE] + [BEP] = [APD] + [CPD] = [APCD]."],
 "Dwusieczna = oś symetrii kąta. Odbicie względem niej to najczęstszy pomysł.");
@@ -332,7 +332,7 @@ t(14,3,'zliczanie parzystosc',2,"Prosta przecina 101-kąt foremny i omija wierzc
 ["Prosta dzieli wierzchołki na dwie grupy: n i 101 − n.","Przecięte odcinki to te, które łączą wierzchołki z różnych grup. Ile ich jest?","n·(101 − n), ale wśród nich są 2 boki. Odejmij je."],
 ["Jeśli prosta omija wielokąt, przecina 0 przekątnych, czyli parzyście wiele.","W przeciwnym razie po jednej stronie jest n wierzchołków, a po drugiej 101 − n.","Przecięte są odcinki łączące obie strony. Jest ich n(101 − n), w tym dokładnie 2 boki.","Przekątnych jest n(101 − n) − 2.","n i 101 − n mają sumę nieparzystą, więc jedna jest parzysta. Iloczyn jest parzysty, po odjęciu 2 dalej parzysty."],
 "Policz wszystko (boki i przekątne), a potem odejmij boki. Często łatwiej policzyć za dużo i odjąć.");
-t(14,4,'okregi',2,"W trójkącie AB = 3·BC. P i Q dzielą AB na 3 równe części, a M to środek AC. Pokaż, że kąt PMQ = 90°.",
+t(14,4,'okregi',2,"W trójkącie ABC jest AB = 3·BC. P i Q dzielą AB na 3 równe części, a M to środek AC. Pokaż, że kąt PMQ = 90°.",
 ["M to środek boku. Dorysuj N, środek AB.","MN to linia środkowa, więc MN = ½BC. A ile to PQ?","PQ = BC, więc NM = NP = NQ. Co to za punkt N?"],
 ["PQ = AB/3 = BC.","Niech N to środek AB. Jest też środkiem PQ, więc NP = NQ = ½PQ.","MN łączy środki boków AC i AB, więc MN = ½BC = ½PQ.","Zatem NM = NP = NQ: punkty P, M, Q leżą na okręgu o środku N i średnicy PQ.","Kąt oparty na średnicy jest prosty, więc kąt PMQ = 90°."],
 "Kąt prosty do udowodnienia? Pokaż, że środek odcinka jest równo odległy od trzech punktów.");
@@ -340,11 +340,11 @@ t(14,5,'cyfry nierownosci',2,"W zapisie liczby n nie ma cyfr 1, 2, 9. Pokaż, ż
 ["Sprawdź kilka przykładów: 3·3, 3·45, 3·88. Na którą cyfrę patrzeć?","Patrz na PIERWSZĄ cyfrę. Pierwsza cyfra n to 3, 4, 5, 6, 7 lub 8.","Więc n leży między 300…0 a 900…0. Pomnóż przez 3."],
 ["Pierwsza cyfra n to 3, 4, 5, 6, 7 lub 8.","Więc 300…0 ≤ n < 900…0 (tyle samo cyfr co n).","Mnożymy przez 3: 900…0 ≤ 3n < 2700…0.","Więc 3n zaczyna się od 9 albo ma o jedną cyfrę więcej i zaczyna się od 1 lub 2. Koniec."],
 "W zadaniach o cyfrach patrz na pierwszą cyfrę (wielkość liczby) albo na ostatnią (podzielność).");
-t(15,1,'algebra parzystosc',2,"Liczby a+b, b+c, c+a to trzy kolejne liczby całkowite, a najmniejsza jest nieparzysta. Pokaż, że a, b, c też są trzema kolejnymi liczbami całkowitymi.",
+t(15,1,'algebra parzystosc',2,"Liczby a, b, c są rzeczywiste. Sumy a+b, b+c, c+a to (w jakiejś kolejności) trzy kolejne liczby całkowite, a najmniejsza jest nieparzysta. Pokaż, że a, b, c też są trzema kolejnymi liczbami całkowitymi.",
 ["Ustaw kolejność, np. a+b < b+c < c+a. Odejmij sąsiednie sumy.","Dostaniesz c = a+1 i a = b+1. Trzeba jeszcze pokazać, że są całkowite!","Dodaj wszystkie trzy sumy. Wyjdzie 2(a+b+c). Użyj tego, że najmniejsza jest nieparzysta."],
 ["Możemy przyjąć a+b < b+c < c+a. Zapisz je jako 2k−1, 2k, 2k+1 (najmniejsza jest nieparzysta).","Suma: 2(a+b+c) = 6k, więc a+b+c = 3k.","a = 3k − 2k = k, b = 3k − (2k+1) = k−1, c = 3k − (2k−1) = k+1.","To kolejne liczby całkowite: k−1, k, k+1."],
 "Liczby rzeczywiste nie muszą być całkowite! Aż 38% uczniów dostało tu tylko 2 punkty. Sprawdź, czy używasz wszystkich założeń.");
-t(15,2,'okregi przystawanie',2,"W równoległoboku ABCD symetralna AB przecina CD w X, a przekątne przecinają się w E. Pokaż, że XE = ½AD.",
+t(15,2,'okregi przystawanie',2,"W równoległoboku ABCD (kąt A jest ostry) symetralna AB przecina CD w X, a przekątne przecinają się w E. Pokaż, że XE = ½AD.",
 ["½AD sugeruje linię środkową. Niech M to środek AB. Ile wynosi ME?","ME łączy środki boków w trójkącie ABD, więc ME = ½AD. Zostaje pokazać XE = ME.","E jest w połowie wysokości równoległoboku, a XM jest prostopadłe do podstaw."],
 ["Niech M to środek AB. E to środek BD, więc ME jest linią środkową trójkąta ABD i ME = ½AD.","Odcinek XM jest prostopadły do AB i CD. E leży w połowie drogi między prostymi AB i CD.","Więc E leży na symetralnej odcinka XM, a to znaczy, że XE = ME.","Zatem XE = ½AD."],
 "„Pół boku” w tezie = szukaj środków i linii środkowej.");
@@ -352,11 +352,11 @@ t(15,3,'turnieje szufladki',2,"Turniej chłopców i dziewczyn, każdy z każdym,
 ["Załóż, że żadna dziewczyna nie pokonała chłopca. Z kim wtedy przegrywali chłopcy?","Chłopców jest k. Ile najwięcej porażek może mieć chłopiec, jeśli przegrywa tylko z chłopcami?","Porażek jest od 1 do k−1. To k−1 możliwości dla k chłopców."],
 ["Załóżmy, że żadna dziewczyna nie wygrała z chłopcem. Chłopcy przegrywali więc tylko z chłopcami.","Chłopców jest k. Każdy grał z k−1 chłopcami, więc ma od 1 do k−1 porażek.","To tylko k−1 możliwych wyników dla k chłopców, więc dwaj mają tyle samo porażek.","To sprzeczne z treścią. Więc jakaś dziewczyna pokonała jakiegoś chłopca."],
 "Dobrze policz możliwości. Tu wynik 0 odpada, bo każdy przegrał co najmniej raz.");
-t(15,4,'nierownosci katy',3,"Kąt A = 45°, kąt C jest rozwarty. Pokaż, że BC + (√2 − 1)·CA < AB.",
+t(15,4,'nierownosci katy',3,"W trójkącie ABC kąt A = 45°, a kąt C jest rozwarty. Pokaż, że BC + (√2 − 1)·CA < AB.",
 ["√2 pojawia się w trójkącie 45°, 45°, 90°. Zbuduj taki trójkąt z bokiem CA.","Na AB zaznacz D, że kąt ACD = 90°. Ile wynoszą CD i AD?","CD = CA, AD = √2·CA. Użyj nierówności trójkąta dla BCD."],
 ["Kąt C jest rozwarty, więc na AB istnieje punkt D, dla którego kąt ACD = 90°.","Trójkąt ACD ma kąty 45°, 90°, 45°, więc CD = CA i AD = √2·CA.","Nierówność trójkąta BCD: BC < CD + DB = CA + (AB − √2·CA).","Przenosimy: BC + (√2 − 1)·CA < AB."],
 "45° i √2 razem? Prawie na pewno trzeba zbudować połowę kwadratu.");
-t(15,5,'pierwsze podzielnosc',3,"Dla każdego n ≥ 1 ułamek (a+n)/(b+n) da się skrócić. Pokaż, że a = b.",
+t(15,5,'pierwsze podzielnosc',3,"Liczby a, b są dodatnie i całkowite. Dla każdego całkowitego n ≥ 1 ułamek (a+n)/(b+n) da się skrócić. Pokaż, że a = b.",
 ["Warunek działa dla KAŻDEGO n, więc możesz wybrać wygodne n.","Załóż a > b. Wybierz n tak, żeby a+n było liczbą pierwszą.","Liczbę pierwszą p można skrócić tylko przez p. Czy b+n dzieli się przez p?"],
 ["Załóżmy, że a ≠ b, np. a > b (dla a < b jest tak samo).","Liczb pierwszych jest nieskończenie wiele, więc istnieje n ≥ 1, dla którego p = a + n jest pierwsza.","Ułamek z licznikiem p można skrócić tylko przez p.","Ale 0 < b + n < a + n = p, więc b + n nie dzieli się przez p. Ułamka nie da się skrócić. Sprzeczność.","Zatem a = b."],
 "„Dla każdego n” to prezent: sam wybierasz n, które da sprzeczność.");
@@ -373,7 +373,7 @@ t(16,3,'podzielnosc algebra',2,"5a + 3b dzieli się przez a + b. Pokaż, że a =
 ["Ile to jest (5a+3b) podzielone przez (a+b)? Między jakimi liczbami leży?","3(a+b) < 5a+3b < 5(a+b). Jaka liczba całkowita leży między 3 a 5?","Wynik dzielenia to 4."],
 ["a i b są dodatnie, więc 3(a+b) = 3a+3b < 5a+3b < 5a+5b = 5(a+b).","Wynik dzielenia jest liczbą całkowitą większą od 3 i mniejszą od 5, czyli równa się 4.","5a + 3b = 4a + 4b, więc a = b."],
 "Podzielność + oszacowanie to świetne połączenie: wynik jest całkowity i leży w małym przedziale.");
-t(16,4,'okregi katy',2,"W równoległoboku K na BC, L na CD, AB + BK = AD + DL. Pokaż, że dwusieczna kąta A jest prostopadła do KL.",
+t(16,4,'okregi katy',2,"W równoległoboku ABCD punkt K leży na BC, L na CD i AB + BK = AD + DL. Pokaż, że dwusieczna kąta A jest prostopadła do KL.",
 ["Zamień AB na CD i AD na BC. Uprość warunek.","CD − DL = BC − BK. Co to za odcinki?","CL = CK, więc trójkąt KLC jest równoramienny. Co robi w nim dwusieczna kąta C?"],
 ["AB = CD i AD = BC, więc CD + BK = BC + DL, czyli CD − DL = BC − BK.","To znaczy CL = CK. Trójkąt KLC jest równoramienny.","W trójkącie równoramiennym dwusieczna kąta C jest prostopadła do podstawy KL.","Dwusieczne przeciwległych kątów A i C równoległoboku są równoległe, więc dwusieczna kąta A też jest prostopadła do KL."],
 "Warunek z sumami odcinków? Przenieś tak, żeby powstały różnice. Często to po prostu jeden odcinek.");
@@ -394,7 +394,7 @@ t(17,3,'podzielnosc kolorowanie',2,"Malujemy liczby 1–100 tak, że dwie różn
 ["Podziel liczby według reszty z dzielenia przez 4. Które pary mają sumę podzielną przez 4?","Liczby 4, 8, 12, …, 100: każde dwie mają sumę podzielną przez 4. Ile ich jest?","Potrzeba co najmniej 25. Teraz pokaż, że 25 wystarczy."],
 ["Liczb podzielnych przez 4 jest 25 i każde dwie mają sumę podzielną przez 4. Muszą mieć różne kolory, więc potrzeba co najmniej 25.","25 wystarczy: liczby z resztą 0 malujemy na 25 różnych kolorów. Liczby z resztą 2 (też 25) również na te same 25 kolorów, każdą innym.","Wszystkie liczby z resztą 1 malujemy na czerwono, a z resztą 3 na niebiesko (to dwa z naszych 25 kolorów).","Suma podzielna przez 4 powstaje tylko z reszt 0+0, 2+2, 1+3. W każdym z tych przypadków kolory są różne.","Odpowiedź: 25."],
 "Dwie części dowodu: „mniej się nie da” i „tyle wystarczy”. Druga część to konkretny przykład malowania.");
-t(17,4,'pola okregi',3,"Pięciokąt ABCDE: kąt CDE = 90°, AC = AD, BD = BE. Pokaż, że pole ABD = pole ABCE.",
+t(17,4,'pola okregi',3,"Pięciokąt wypukły ABCDE: kąt CDE = 90°, AC = AD, BD = BE. Pokaż, że pole ABD = pole ABCE.",
 ["ABD i ABCE powstają z pięciokąta przez odcięcie kawałków. Jakich?","Pokaż, że [BCD] + [ADE] = [CDE].","A leży nad środkiem CD, a B nad środkiem DE. Policz odległości."],
 ["Niech CD = 2a i DE = 2b. AC = AD, więc A leży na symetralnej CD, która jest równoległa do DE. Odległość A od prostej DE to a.","Tak samo BD = BE, więc odległość B od prostej CD to b.","[BCD] = ½·2a·b = ab, [ADE] = ½·2b·a = ab, [CDE] = ½·2a·2b = 2ab.","[ABD] = całość − [BCD] − [ADE] = całość − 2ab.","[ABCE] = całość − [CDE] = całość − 2ab. Pola są równe."],
 "Równe odcinki od jednego punktu (AC = AD) oznaczają: punkt leży na symetralnej.");
@@ -406,16 +406,16 @@ t(17,5,'parzystosc',3,"Na prostej jest n punktów (n nieparzyste) w całkowitych
 t(18,1,'katy',1,"W trójkącie ABC na AB jest D, na BC jest E. Kąt ADC = kąt BDE i kąt BCD = kąt AED. Pokaż, że AE = BE.",
 ["AE = BE, gdy trójkąt ABE jest równoramienny. Które kąty muszą być równe?","Trzeba pokazać, że kąt ABE = kąt BAE. Policz je z trójkątów DBC i ADE.","Skoro ADC = BDE, to kąty przyległe BDC i ADE też są równe."],
 ["Kąty ADC i BDE są równe, więc ich kąty przyległe też: kąt BDC = kąt ADE.","W trójkącie BCD: kąt B = 180° − kąt BDC − kąt BCD.","W trójkącie ADE: kąt DAE = 180° − kąt ADE − kąt AED.","Po prawej stronie są te same liczby, więc kąt B = kąt DAE.","Trójkąt ABE ma równe kąty przy A i B, więc AE = BE."],
-"Aż 41% uczniów straciło tu 1 punkt za niedokładny zapis. Pisz każdy krok i podawaj powód.");
+"Aż 41% uczniów dostało tu 5 punktów zamiast 6. Pisz każdy krok i podawaj powód.");
 t(18,2,'skrajny istnieje',1,"Na tablicy są 2 i 5. Ruch: zastąp jedną z liczb sumą obu. Czy można dostać dwie kolejne liczby naturalne?",
 ["Pomyśl od końca. Z jakiej pary mogły powstać liczby n i n+1?","Nowa liczba to suma, czyli ta większa. Jakie były liczby przed ruchem?","Przed ruchem było n i 1. Czy na tablicy może się pojawić 1?"],
 ["Na początku (2 i 5) liczby nie są kolejne. Załóżmy, że po pewnym ruchu są n i n+1.","Nowa liczba jest sumą, więc jest większa od drugiej. Nowa to n+1, a wcześniej w jej miejscu było (n+1) − n = 1.","Ale 1 nigdy się nie pojawi: na początku są 2 i 5, a każdy ruch zamienia liczbę na większą.","Odpowiedź: nie można."],
 "W zadaniach o ruchach cofnij się o jeden krok od końca. Często to wystarczy.");
-t(18,3,'cyfry',2,"Między cyfrę dziesiątek a cyfrę jedności liczby n wstawiamy cyfrę i dostajemy 6n. Znajdź wszystkie n.",
+t(18,3,'cyfry',2,"Liczba n ma co najmniej 2 cyfry. Między jej cyfrę dziesiątek a cyfrę jedności wstawiamy cyfrę i dostajemy 6n. Znajdź wszystkie n.",
 ["Zapisz n = 10a + b, gdzie b to cyfra jedności, a a to cała reszta.","Po wstawieniu cyfry c: 100a + 10c + b = 6(10a + b).","Po uproszczeniu: 8a + 2c = b. A b to tylko jedna cyfra!"],
 ["n = 10a + b, gdzie b jest cyfrą jedności i a ≥ 1.","Po wstawieniu c: 100a + 10c + b = 60a + 6b.","Stąd 40a + 10c = 5b, czyli 8a + 2c = b.","b ≤ 9, więc a = 1. Wtedy 8 + 2c ≤ 9 daje c = 0 i b = 8.","Odpowiedź: n = 18. Sprawdzenie: 108 = 6·18."],
 "W zapisie 10a + b liczba a może mieć wiele cyfr. Nie zakładaj, że n jest dwucyfrowe.");
-t(18,4,'przystawanie katy',1,"Równoległobok ABCD, AB > AD. X i Y na półprostej BD, CX = CB, AY = AB. Pokaż, że DX = DY.",
+t(18,4,'przystawanie katy',1,"Równoległobok ABCD, AB > AD. X i Y (różne od B) leżą na półprostej BD, CX = CB, AY = AB. Pokaż, że DX = DY.",
 ["Znajdź trójkąty z bokami DX i DY, np. XCD i DAY.","CX = CB = DA oraz AY = AB = DC. Brakuje kąta między nimi.","Policz kąty DAY i XCD z trójkątów równoramiennych ABY i CBX."],
 ["CX = CB = DA oraz AY = AB = DC.","Trójkąt ABY jest równoramienny: kąt AYD = kąt ABD = kąt CDX (naprzemianległe).","Trójkąt CBX jest równoramienny: kąt CXB = kąt CBD = kąt ADB (naprzemianległe).","Kąt DAY = kąt ADB − kąt AYD, a kąt XCD = kąt CXB − kąt CDX (z kąta zewnętrznego). Są równe.","Trójkąty DAY i XCD są przystające (bok–kąt–bok), więc DY = DX."],
 "Zrób duży, porządny rysunek. Przy małym łatwo pomylić kolejność punktów na półprostej.");
@@ -424,7 +424,7 @@ t(18,5,'szufladki tablice',2,"Tabela 4×4 z 1 i 2. Liczymy sumy wierszy i iloczy
 ["Możliwe sumy: 4, 5, 6, 7, 8. Możliwe iloczyny: 1, 2, 4, 8, 16. Różnych liczb jest 8: 1, 2, 4, 5, 6, 7, 8, 16.","Załóżmy, że wszystkie 8 wyników jest różnych. Wtedy każda z 8 liczb wystąpiła, w tym 1 i 16.","1 to kolumna z samych jedynek, a 16 to kolumna z samych dwójek.","Każdy wiersz zawiera więc 1 i 2, i jego suma to 5, 6 lub 7.","Wiersze są 4, a możliwości 3, więc dwie sumy są równe. Sprzeczność."],
 "Gdy liczba szufladek = liczbie rzeczy, każda szufladka musi być zajęta. Zbadaj te najdziwniejsze.");
 
-t(19,1,'algebra',2,"Liczby a(b+c) i b(a+c) są kolejnymi liczbami całkowitymi. Pokaż, że jedna z nich jest kwadratem.",
+t(19,1,'algebra',2,"Liczby a, b, c są całkowite, a iloczyny a(b+c) i b(a+c) są kolejnymi liczbami całkowitymi. Pokaż, że jedna z nich jest kwadratem.",
 ["Odejmij jedną od drugiej. Ile wynosi różnica?","a(b+c) − b(a+c) = c(a − b) = 1 (albo −1).","Iloczyn dwóch liczb całkowitych równy 1: jakie to mogą być liczby?"],
 ["Załóżmy, że a(b+c) jest większe o 1. Wtedy ab + ac − ab − bc = c(a − b) = 1.","c i a − b są całkowite, więc obie są równe 1 albo obie −1. W obu przypadkach a − b = c.","Czyli b + c = a i a(b+c) = a², kwadrat.","Gdy większe jest b(a+c), tak samo dostajemy a + c = b i b(a+c) = b²."],
 "„Kolejne liczby” = różnica 1. Iloczyn całkowitych równy 1 to 1·1 albo (−1)·(−1). Nie zapomnij o minusach.");
@@ -432,7 +432,7 @@ t(19,2,'szufladki nierownosci',1,"Kwadrat 6×6 rozcięto na 8 prostokątów o ca
 ["Załóż, że wszystkie pola są różne. Jaka jest najmniejsza możliwa suma?","1 + 2 + … + 8 = 36. A pole kwadratu to 36.","Więc pola to dokładnie 1, 2, …, 8. Czy prostokąt o polu 7 się zmieści?"],
 ["Załóżmy, że pola są różne. Są to różne dodatnie liczby całkowite, więc ich suma ≥ 1 + 2 + … + 8 = 36.","Suma pól to 36, więc pola to dokładnie 1, 2, 3, 4, 5, 6, 7, 8.","Prostokąt o polu 7 i całkowitych bokach to 1×7.","Nie zmieści się równolegle do boków w kwadracie 6×6. Sprzeczność.","Więc dwa prostokąty mają równe pola."],
 "Wszystko wychodzi „na styk”? To dobrze! Wtedy znasz dokładnie każdą liczbę i szukasz tej, która nie pasuje.");
-t(19,3,'przystawanie katy',1,"W trapezie ABCD na AC leży P, a kąty BPC, BAD, ABC, ACB są równe. Pokaż, że AP = CD.",
+t(19,3,'przystawanie katy',1,"W trapezie ABCD o podstawach AB i CD na AC leży P, a kąty BPC, BAD, ABC, ACB są równe. Pokaż, że AP = CD.",
 ["Które trójkąty mają boki AP i CD? ABP i CAD.","Kąt ABC = kąt ACB, więc AB = AC.","Porównaj kąty: BAP z ACD oraz APB z ADC."],
 ["Kąt ABC = kąt ACB, więc AB = AC.","AB ∥ CD, więc kąt BAP = kąt ACD (naprzemianległe).","Kąt APB = 180° − kąt BPC = 180° − kąt BAD = kąt ADC.","Trójkąty ABP i CAD mają równe dwa kąty (więc i trzeci) oraz bok AB = CA. Są przystające (kąt–bok–kąt).","Zatem AP = CD."],
 "Zaznacz wszystkie równe kąty jednym kolorem na rysunku. Trójkąty przystające same się pokażą.");
@@ -478,7 +478,7 @@ t(21,3,'skrajny',2,"Pionek na planszy 1×100 robi ruchy o 1, 2, …, 99 pól i o
 ["Zacznij od KOŃCA. Gdzie można zrobić ruch o 99 pól?","Ostatni ruch łączy pola 1 i 100. Ruch o 98 łączy 1 i 99 albo 2 i 100.","Idź do tyłu: 100 ← 1 ← 99 ← 2 ← 98 ← … Gdzie skończysz?"],
 ["Ruch o 99 pól jest możliwy tylko między polami 1 i 100. To ostatni ruch.","Załóżmy, że ostatnie pole to 100, a przedostatnie 1. Ruch o 98 do pola 1 mógł być tylko z pola 99.","Ruch o 97 do pola 99 mógł być z pola 2 (pole 196 nie istnieje). I tak dalej, każdy krok jest wymuszony.","Od końca: 100, 1, 99, 2, 98, 3, …, 52, 49, 51, 50. Start: 50.","Jeśli ostatnie pole to 1, przez symetrię (pole k zamienia się na 101 − k) start to 51.","Odpowiedź: 50 lub 51."],
 "Duży ruch daje mało możliwości, dlatego zaczynaj od największego, czyli od końca.");
-t(21,4,'okregi pola',2,"Trapez ABCD, P na AB, Q na CD, AQ = BQ, CP = DP. Pokaż, że AP + DQ = BP + CQ.",
+t(21,4,'okregi pola',2,"Trapez ABCD o podstawach AB i CD, P na AB, Q na CD, AQ = BQ, CP = DP. Pokaż, że AP + DQ = BP + CQ.",
 ["AQ = BQ znaczy, że Q leży na symetralnej AB. A P?","Dorysuj środki podstaw: M na AB i N na CD. Jaką figurą jest PMQN?","PMQN to prostokąt, więc PM = QN. Zapisz AP i DQ za pomocą połówek podstaw."],
 ["Niech M to środek AB, a N środek CD. Q leży na symetralnej AB, więc QM ⊥ AB. Tak samo PN ⊥ CD.","QM i PN są prostopadłe do podstaw, więc PMQN to prostokąt i PM = QN (gdy P = M, to też Q = N i teza jest oczywista).","Niech P leży między A i M. Wtedy AP = ½AB − PM, a DQ = ½CD + QN.","Suma: AP + DQ = ½AB + ½CD.","To połowa sumy podstaw, więc druga połowa, BP + CQ, jest taka sama. Gdy P leży między M i B, jest podobnie."],
 "Dwa równe odcinki z jednego punktu: narysuj wysokość trójkąta równoramiennego.");
@@ -679,7 +679,7 @@ egz(x){const a=Z.filter(z=>z.e==x.e),kon=x.t+3*36e5;
   document.getElementById('kon').onclick=()=>{x.k=1;save();clearInterval(tick);V.egz(x);scrollTo(0,0)}}
  document.getElementById('an').onclick=()=>{clearInterval(tick);delete st.ex;save();V.probna();scrollTo(0,0)}},
 sciaga(){M.innerHTML=`<h1>Ściąga przed zawodami</h1>
- <h2>Nie wiem, od czego zacząć</h2><ol><li>Przeczytaj treść dwa razy. Podkreśl, co wiesz i co masz pokazać.</li><li>Sprawdź małe liczby albo zrób duży, dokładny rysunek.</li><li>Zapytaj: z jakim schematem mi się to kojarzy?</li><li>Zacznij od końca: co wystarczy pokazać, żeby teza była prawdziwa?</li><li>Stoisz w miejscu od 20–30 minut? Przejdź do innego zadania i wróć później.</li><li>Sprawdź, którego założenia jeszcze nie użyłeś. Zwykle wszystkie są potrzebne.</li></ol>
+ <h2>Nie wiem, od czego zacząć</h2><ol><li>Przeczytaj treść dwa razy. Podkreśl, co wiesz i co masz pokazać.</li><li>Sprawdź małe liczby albo zrób duży, dokładny rysunek.</li><li>Zapytaj: z jakim schematem mi się to kojarzy?</li><li>Zacznij od końca: co wystarczy pokazać, żeby teza była prawdziwa?</li><li>Stoisz w miejscu od 20–30 minut? Przejdź do innego zadania i wróć później.</li><li>Sprawdź, które założenie nie było jeszcze użyte. Zwykle wszystkie są potrzebne.</li></ol>
  <h2>Słowa z treści i co z nimi zrobić</h2><div class="tw"><table><tr><th>Widzisz</th><th>Pomyśl o</th></tr>${[['„Wykaż, że pewne dwa…”','zasada szufladkowa','szufladki'],['„Czy istnieje…”','przykład albo sprzeczność','istnieje'],['„nieparzyste”, „kolejne liczby”','parzystość','parzystosc'],['„dzieli się przez”','reszty, zostaw jeden składnik','podzielnosc'],['„każdy z każdym”','n(n−1)/2 meczów','turnieje'],['„środek odcinka”','linia środkowa, dorysuj drugi środek','okregi'],['„dwusieczna” i proste równoległe','trójkąt równoramienny','katy'],['„AC = BD”, „wykaż, że AE = BF”','trójkąty przystające','przystawanie'],['„równe pola”','ta sama podstawa i wysokość','pola'],['„najmniejsza możliwa”','dowód + przykład','nierownosci'],['ruchy na tablicy lub planszy','co było krok wcześniej?','skrajny']].map(r=>`<tr><td>${r[0]}</td><td><a href="#/s/${r[2]}">${r[1]}</a></td></tr>`).join('')}</table></div>
  <h2>Jak pisać, żeby dostać 6 punktów</h2><ul><li>Pisz zdaniami. Przy każdym kroku podaj powód: „bo…”, „z założenia…”.</li><li>Każda nowa litera i punkt muszą być opisane: „Niech M będzie środkiem AB”.</li><li>„Wyznacz wszystkie”: znajdź je, pokaż, że nie ma innych, i sprawdź, że pasują.</li><li>„Najmniejsza” lub „największa”: pokaż, że lepiej się nie da, i podaj przykład.</li><li>Dowód nie wprost: „Załóżmy przeciwnie, że…” i na końcu „Sprzeczność”.</li><li>Masz tylko część? Też ją oddaj. Ważny krok może dać 2 punkty.</li></ul>
  <h2>Błędy, które zabierają punkty</h2><ul><li><b>Same przykłady.</b> Sprawdzenie 10 liczb to nie dowód dla wszystkich.</li><li><b>Założenie tezy.</b> Nie zaczynaj od tego, co masz pokazać.</li><li><b>Szczególny rysunek.</b> Punkt „gdzieś na boku” to nie zawsze środek boku.</li><li><b>Zła cecha przystawania.</b> Bok–bok–kąt nie działa.</li><li><b>x² = y², więc x = y.</b> Może też być x = −y.</li><li><b>√(x + y) = √x + √y.</b> To nieprawda.</li><li><b>Dzielenie przez zero.</b> Przed dzieleniem napisz, dlaczego to nie zero.</li><li><b>„Liczba niecałkowita to ułamek”.</b> Są też niewymierne, np. √2.</li></ul>
